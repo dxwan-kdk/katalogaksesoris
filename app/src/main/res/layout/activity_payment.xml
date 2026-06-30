@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Konfirmasi Pembayaran"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1A202C"
+        android:layout_marginBottom="24dp" />
+
+    <EditText
+        android:id="@+id/etAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tulis Alamat Pengiriman Rumah Anda"
+        android:minLines="3"
+        android:gravity="top"
+        android:background="@android:drawable/editbox_background"
+        android:padding="16dp"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pilihan Metode Pembayaran"
+        android:textStyle="bold"
+        android:textColor="#2D9CDB"
+        android:layout_marginBottom="12dp" />
+
+    <RadioGroup
+        android:id="@+id/rgPaymentMethod"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp">
+        <RadioButton android:id="@+id/rbTransfer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Transfer Virtual Account" android:checked="true"/>
+        <RadioButton android:id="@+id/rbEwallet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E-Wallet (Dana / GoPay)"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/tvFinalTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Tagihan: Rp 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A202C"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/btnProsesBayar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="BAYAR SEKARANG"
+        android:backgroundTint="#2D9CDB"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"/>
+</LinearLayout>
